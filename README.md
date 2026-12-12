@@ -30,6 +30,15 @@ const sailtrack = {
 <tr>
 <td width="50%">
 
+### 📋 [Workforce Hub](https://github.com/sailtrack410/workforce-hub)
+
+企业级劳动力管理平台 — 排班、工单、统计与数据流设计，Java 后端课程作业的完整落地。
+
+`Java` · `Spring Boot` · `Full-Stack`
+
+</td>
+<td width="50%">
+
 ### 🎓 [绵城一码通 / student-hub](https://github.com/sailtrack410/student-hub)
 
 高校一站式校园服务平台 — 整合查询、服务、社区等校园场景，学生端开箱即用。
@@ -37,6 +46,8 @@ const sailtrack = {
 `Java` · `Spring Boot` · `MySQL`
 
 </td>
+</tr>
+<tr>
 <td width="50%">
 
 ### 🤖 [Learning Agent Hub](https://github.com/sailtrack410/learning-agent-hub)
@@ -44,17 +55,6 @@ const sailtrack = {
 高校个性化学习多智能体系统 — 用多个协作 Agent 为学生规划学习路径。
 
 `Java` · `Multi-Agent` · `AI`
-
-</td>
-</tr>
-<tr>
-<td width="50%">
-
-### 📋 [Workforce Hub](https://github.com/sailtrack410/workforce-hub)
-
-企业级劳动力管理平台 — 排班、工单、统计与数据流设计，Java 后端课程作业的完整落地。
-
-`Java` · `Spring Boot` · `Full-Stack`
 
 </td>
 <td width="50%">
@@ -103,7 +103,7 @@ iflow CLI 网页端的多 Agent 编排实验 — 用中国古代官制设计 Age
 
 ## 🎯 What I'm Up To
 
-- 🔭 **Building** — 绵城一码通（student-hub），高校一站式服务平台
+- 🔭 **Building** — Workforce Hub，企业级劳动力管理平台
 - 🌱 **Learning** — 多智能体系统设计与 LLM 工程化落地
 - 🧩 **Exploring** — MCP 生态、Agent Workflow、AI 辅助开发
 - 💬 **Ask me about** — Java 后端架构、校园平台产品设计、Agent 编排
