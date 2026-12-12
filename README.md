@@ -50,11 +50,11 @@ const sailtrack = {
 <tr>
 <td width="50%">
 
-### 🏫 [智慧乡村 / xiangcun](https://github.com/sailtrack410/xiangcun)
+### 📋 [Workforce Hub](https://github.com/sailtrack410/workforce-hub)
 
-Spring Boot + Vue 全栈管理系统，面向乡村治理信息化场景。
+企业级劳动力管理平台 — 排班、工单、统计与数据流设计，Java 后端课程作业的完整落地。
 
-`Spring Boot` · `Vue` · `Full-Stack`
+`Java` · `Spring Boot` · `Full-Stack`
 
 </td>
 <td width="50%">
@@ -97,9 +97,7 @@ iflow CLI 网页端的多 Agent 编排实验 — 用中国古代官制设计 Age
 
 <div align="center">
 
-<a href="https://github.com/sailtrack410/student-hub">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=sailtrack410&theme=tokyonight&hide_border=true&locale=en" height="165" alt="Streak Stats" />
-</a>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=sailtrack410&theme=tokyonight&hide_border=true&locale=en" height="165" alt="Streak Stats" />
 
 </div>
 
