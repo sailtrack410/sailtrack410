@@ -7,6 +7,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/CS%20Student-Mianyang%20City%20College-70A5FD?style=flat-square" alt="School" />
   <img src="https://img.shields.io/badge/Focus-Backend%20%26%20AI%20Agent-70A5FD?style=flat-square" alt="Focus" />
+  <a href="https://www.sailtrack.cn/"><img src="https://img.shields.io/badge/Blog-www.sailtrack.cn-70A5FD?style=flat-square" alt="Blog" /></a>
   <img src="https://visitor-badge.laobi.icu/badge?page_id=sailtrack410.sailtrack410" alt="Visitors" />
 </p>
 
@@ -15,7 +16,7 @@
   <a href="https://github.com/sailtrack410?tab=repositories"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fsearch%2Fissues%3Fq%3Dis%253Apr%2Bis%253Aopen%2Bauthor%253Asailtrack410%2B-user%253Asailtrack410%26per_page%3D1&amp;query=%24.total_count&amp;label=Open%20OSS%20PRs&amp;style=flat-square&amp;color=9B59B6" alt="Open OSS PRs" /></a>
 </p>
 
-Java 后端方向，做校园服务平台与多 Agent 系统。近一年 **900+ 次贡献**、**121 个 PR**，在 **9 个开源仓库**合并 **19 个 PR**（`KiroCrew`、`ds-harness-remote`、`ruby_llm` 等）。
+Java 后端方向，做校园服务平台与多 Agent 系统，踩坑和思考都写在博客 [www.sailtrack.cn](https://www.sailtrack.cn/)。近一年 **900+ 次贡献**、**121 个 PR**，在 **9 个开源仓库**合并 **19 个 PR**（`KiroCrew`、`ds-harness-remote`、`ruby_llm` 等）。
 
 ---
 
@@ -180,6 +181,7 @@ Halo 博客的 Steam 游戏库展示插件：游玩时长、成就与本地化�
 ## 📫 Connect
 
 <div align="center">
+  <a href="https://www.sailtrack.cn/"><img src="https://img.shields.io/badge/Blog-www.sailtrack.cn-70A5FD?style=for-the-badge" alt="Blog" /></a>
   <a href="https://github.com/sailtrack410"><img src="https://img.shields.io/badge/GitHub-sailtrack410-181717?style=for-the-badge&logo=github" alt="GitHub" /></a>
   <a href="mailto:sailtrack410@gmail.com"><img src="https://img.shields.io/badge/Email-sailtrack410@gmail.com-EA4335?style=for-the-badge&logo=gmail" alt="Email" /></a>
 </div>
